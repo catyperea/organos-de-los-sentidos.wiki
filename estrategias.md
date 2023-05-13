@@ -1,0 +1,1 @@
+mediante videos los estudiantes observan los órganos de los sentidos* nombrar los órganos de los sentidos  forma de juego* dibujar los organos de acuerdo a su creatividad.
